@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Taller Claude 1.0</title>
+  <meta name="claude:search" content="Página web de un alumno del Taller Claude 1.0, hecha con HTML, CSS y JavaScript. Muestra tarjetas con lo aprendido cada semana y un botón que muestra y oculta las preguntas frecuentes. Estilo de póster con amarillo colonial y azul profundo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="barra">
+    <div class="contenedor barra-in">
+      <a class="marca" href="#inicio">Taller Claude 1.0</a>
+      <nav>
+        <a href="#semanas">Semanas</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="contenedor hero-in">
+        <div class="hero-texto">
+          <p class="etiqueta">Academia Lapnex · martes 6:30 PM</p>
+          <h1>Juan aprende a construir con Claude</h1>
+          <p class="bajada">Mi diario del taller: de escribir buenos prompts a publicar mi primera página web con HTML, CSS y JavaScript.</p>
+          <a class="boton" href="#semanas">Ver lo que llevo</a>
+        </div>
+        <figure class="hero-dibujo" aria-label="Ventana de navegador con código y un globo de chat">
+          <svg viewBox="0 0 420 320" role="img">
+            <rect x="10" y="20" width="400" height="280" rx="18" class="v-marco"/>
+            <rect x="10" y="20" width="400" height="44" rx="18" class="v-barra"/>
+            <rect x="10" y="46" width="400" height="18" class="v-barra"/>
+            <circle cx="40" cy="42" r="7" class="v-p1"/>
+            <circle cx="62" cy="42" r="7" class="v-p2"/>
+            <circle cx="84" cy="42" r="7" class="v-p3"/>
+            <text x="40" y="104" class="v-cod">&lt;h1&gt;Hola&lt;/h1&gt;</text>
+            <rect x="40" y="124" width="180" height="12" rx="6" class="v-linea"/>
+            <rect x="60" y="148" width="220" height="12" rx="6" class="v-linea2"/>
+            <rect x="60" y="172" width="150" height="12" rx="6" class="v-linea"/>
+            <rect x="40" y="196" width="120" height="12" rx="6" class="v-linea2"/>
+            <rect x="40" y="232" width="130" height="40" rx="20" class="v-boton"/>
+            <text x="105" y="258" text-anchor="middle" class="v-btxt">clic</text>
+            <path d="M250 200 h140 a16 16 0 0 1 16 16 v50 a16 16 0 0 1 -16 16 h-96 l-26 22 v-22 h-18 a16 16 0 0 1 -16 -16 v-50 a16 16 0 0 1 16 -16z" class="v-globo"/>
+            <text x="320" y="238" text-anchor="middle" class="v-gtxt">Claude,</text>
+            <text x="320" y="262" text-anchor="middle" class="v-gtxt">armemos esto</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section class="semanas" id="semanas">
+      <div class="contenedor">
+        <h2>Lo que voy aprendiendo</h2>
+        <div class="tarjetas" id="tarjetas"></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="contenedor">
+        <h2>Preguntas frecuentes</h2>
+        <button class="boton boton-faq" id="btnFaq" aria-expanded="false" aria-controls="listaFaq">Mostrar preguntas frecuentes</button>
+        <div class="lista-faq" id="listaFaq" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Hecho por Juan con HTML, CSS y JavaScript · Ejercicio de la semana 2 del Taller Claude 1.0</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
